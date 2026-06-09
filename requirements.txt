@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+shap
+joblib
+mlflow
+jupyter
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+kafka-python
